@@ -6,7 +6,7 @@ Made by **Maycon Antonio** — Instagram [@mayc028](https://instagram.com/mayc02
 
 ## What it does
 
-- Loads up to **16 plugins** listed in `plugins.txt`, one by one,
+- Loads up to **5 plugins** listed in `plugins.txt`, one by one,
   after the dashboard has settled
 - **No required folder:** put `MKLoader.xex` in any folder you choose and keep
   `plugins.txt` next to it in that same folder. MKLoader finds its own folder at
